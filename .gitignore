@@ -1,0 +1,44 @@
+# --- Byte-compiled / cache files ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual environments ---
+venv/
+.venv/
+env/
+ENV/
+
+# --- Secrets / environment variables ---
+.env
+.streamlit/secrets.toml
+
+# --- Data ---
+# We keep the folders (via .gitkeep) but never the data itself - it can be
+# large, and if it's a real customer dataset it likely shouldn't be public.
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# --- Trained models ---
+# .joblib/.pkl files are binary and can get large fast. Anyone who clones
+# the repo re-runs the training pipeline to regenerate them.
+models/saved/*
+!models/saved/.gitkeep
+
+# --- Logs ---
+reports/logs/*
+!reports/logs/.gitkeep
+*.log
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- IDE ---
+.vscode/
+.idea/

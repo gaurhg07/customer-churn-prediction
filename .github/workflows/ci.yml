@@ -1,0 +1,29 @@
+name: CI
+
+# Deliberately lightweight: syntax + basic style checks only, on every
+# push and pull request against main. Installing the full requirements.txt
+# and running the actual pipeline in CI is a natural next step - it's
+# left out for now specifically because a couple of dependencies here
+# (xgboost, shap) can be slow or finicky to install in a fresh CI
+# runner, and that's a bigger investment than this project's current
+# stage calls for. See the README's "Future Improvements" section.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  style-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+
+      - name: Run style + syntax check
+        run: python scripts/check_style.py .

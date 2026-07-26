@@ -1,0 +1,30 @@
+# requirements.txt
+# ---------------------------------------------------------------------------
+# Every version floor below was verified against Python 3.14 wheel
+# availability in July 2026. Installing with plain `pip install -r
+# requirements.txt` will pull the latest compatible release of each.
+# ---------------------------------------------------------------------------
+
+# --- Core data handling ---
+numpy>=2.2
+pandas>=2.3.3
+scipy>=1.14
+
+# --- Machine learning ---
+scikit-learn>=1.7
+xgboost>=2.1
+imbalanced-learn>=0.13
+
+# --- Explainability ---
+shap>=0.47
+
+# --- Visualization ---
+matplotlib>=3.9
+seaborn>=0.13
+plotly>=5.24
+
+# --- Web app ---
+streamlit>=1.51
+
+# --- Utilities ---
+joblib>=1.4

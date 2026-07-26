@@ -1,0 +1,16 @@
+# .streamlit/config.toml
+#
+# Base theme settings - the officially supported, version-stable way to
+# theme a Streamlit app. app/theme.py layers additional custom CSS on
+# top of this for things the base theme API can't control (fonts,
+# custom badges, the probability gauge), but these core colors will
+# apply correctly even if the custom CSS injection ever breaks across
+# a future Streamlit version.
+
+[theme]
+base = "dark"
+primaryColor = "#C9A227"
+backgroundColor = "#0B1220"
+secondaryBackgroundColor = "#141B2E"
+textColor = "#E8ECF4"
+font = "sans serif"
