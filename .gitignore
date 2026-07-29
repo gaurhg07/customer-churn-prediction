@@ -14,12 +14,12 @@ ENV/
 .streamlit/secrets.toml
 
 # --- Data ---
-# We keep the folders (via .gitkeep) but never the data itself - it can be
-# large, and if it's a real customer dataset it likely shouldn't be public.
+# We keep raw data ignored, but allow the cleaned dataset for Streamlit
 data/raw/*
 data/processed/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
+!data/processed/churn_cleaned.csv
 
 # --- Trained models ---
 # .joblib/.pkl files are binary and can get large fast. Anyone who clones
