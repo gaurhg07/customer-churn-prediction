@@ -24,7 +24,7 @@ data/processed/*
 # --- Trained models ---
 # .joblib/.pkl files are binary and can get large fast. Anyone who clones
 # the repo re-runs the training pipeline to regenerate them.
-models/saved/*
+# models/saved/*
 !models/saved/.gitkeep
 
 # --- Logs ---
