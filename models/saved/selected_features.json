@@ -1,0 +1,15 @@
+[
+  "IsActiveMember",
+  "EngagementScore",
+  "NumOfProducts",
+  "IsOverProducted",
+  "CreditScore",
+  "Balance",
+  "Geography",
+  "TenureToAgeRatio",
+  "CreditScoreBand",
+  "IsZeroBalance",
+  "BalanceToSalaryRatio",
+  "Age",
+  "Gender"
+]

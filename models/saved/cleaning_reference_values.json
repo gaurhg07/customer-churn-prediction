@@ -1,0 +1,14 @@
+{
+  "imputation": {
+    "CreditScore": 651.0,
+    "Age": 38.0,
+    "EstimatedSalary": 101678.42,
+    "Geography": "France"
+  },
+  "outlier_bounds": {
+    "Balance": [
+      -162351.32624999998,
+      270585.54374999995
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "model_name": "Logistic Regression",
+  "best_hyperparameters": {
+    "model__solver": "liblinear",
+    "model__penalty": "l1",
+    "model__C": 0.1
+  },
+  "baseline_metrics": {
+    "Accuracy": 0.6905,
+    "Precision": 0.3259452411994785,
+    "Recall": 0.7102272727272727,
+    "F1-Score": 0.44682752457551383,
+    "ROC-AUC": 0.7709723907766991
+  },
+  "tuned_metrics": {
+    "Accuracy": 0.6955,
+    "Precision": 0.33069828722002637,
+    "Recall": 0.7130681818181818,
+    "F1-Score": 0.45184518451845185,
+    "ROC-AUC": 0.7717739822374228
+  },
+  "cv_roc_auc_during_search": 0.7525267791337042
+}
